@@ -54,6 +54,12 @@ Datatype: idrange:5
         allocatedto: "Damayanthi Jesudas"
     EquivalentTo: 
         xsd:integer[>= 4000 , < 5000]
+
+Datatype: idrange:6
+    Annotations: 
+        allocatedto: "S. Clint Dowland"
+    EquivalentTo: 
+        xsd:integer[>= 5000 , < 6000]
     
 
 Datatype: idrange:7
