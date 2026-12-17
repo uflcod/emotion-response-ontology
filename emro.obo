@@ -1,5 +1,5 @@
 format-version: 1.2
-data-version: releases/2026-11-09
+data-version: releases/2026-12-17
 idspace: dc http://purl.org/dc/elements/1.1/ 
 idspace: oboInOwl http://www.geneontology.org/formats/oboInOwl# 
 idspace: protege http://protege.stanford.edu/plugins/owl/protege# 
@@ -9,6 +9,7 @@ idspace: sssom https://w3id.org/sssom/
 idspace: terms http://purl.org/dc/terms/ 
 ontology: emro
 property_value: owl:versionInfo "2026-11-09" xsd:string
+property_value: owl:versionInfo "2026-12-17" xsd:string
 property_value: terms:contributor https://orcid.org/0000-0001-6906-5548
 property_value: terms:contributor https://orcid.org/0009-0002-7282-0836
 property_value: terms:creator https://orcid.org/0000-0001-9625-1899
